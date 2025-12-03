@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: job-market-analysis-frontend
+  labels:
+    app: job-market-analysis-frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: job-market-analysis-frontend
+  template:
+    metadata:
+      labels:
+        app: job-market-analysis-frontend
+    spec:
+      containers:
+      - name: frontend
+        image: job-market-analysis-frontend:latest
+        ports:
+        - containerPort: 3000
+        env:
+        - name: BACKEND_URL
+          value: "http://job-market-analysis-backend:8000" 
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "500m"
+          limits:
+            memory: "512Mi"
+            cpu: "1"
+      imagePullSecrets:
+      - name: regcred

@@ -1,0 +1,14 @@
+FastAPI
+uvicorn
+sqlalchemy
+psycopg2-binary
+alembic
+pydantic
+httpx
+beautifulsoup4
+playwright
+pytest
+pytest-asyncio
+mypy
+black
+flake8
