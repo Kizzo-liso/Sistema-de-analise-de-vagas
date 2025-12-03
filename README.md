@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Job Market Analysis System
 
 This project is an intelligent job-market analysis system that includes components for scraping job postings, extracting structured information, storing data in PostgreSQL, exposing a FastAPI backend, and providing a React/Next.js interactive dashboard.
@@ -109,3 +110,6 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 ## License
 
 This project is licensed under the MIT License. See the LICENSE file for details.
+=======
+
+>>>>>>> fd574fe76e4e5f8677856dab1204daf488bf7fb3
